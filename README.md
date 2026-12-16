@@ -1,5 +1,5 @@
 
-# Olá! Eu sou Moxtardinha, desenvolvedor full-stack 👋
+# Olá! Eu sou Moxtardinha, desenvolvedor full-stack
 
 Desenvolvedor focado em **Backend**, trabalhando principalmente com Node.js, Express e TypeScript. Gosto de entender como as aplicações funcionam por dentro, desde a modelagem do banco de dados até autenticação, segurança e organização da API.
 
@@ -7,7 +7,7 @@ Atualmente desenvolvo projetos próprios para aplicar conceitos de engenharia de
 
 ---
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 ### Backend
 - Node.js
@@ -59,7 +59,7 @@ Sistema de gerenciamento de locação de veículos.
 - Validação de dados e middleware de autenticação.
 
 
-## 📚 Atualmente estudando
+## Atualmente estudando
 
 - Arquitetura e organização de aplicações backend.
 - TypeScript aplicado ao desenvolvimento de APIs.
